@@ -1,0 +1,23 @@
+# Student Grade Tracker
+
+## Description
+This Java project helps to manage student grades and calculate:
+- Average marks
+- Highest marks
+- Lowest marks
+
+## Features
+- Add student details
+- Store marks using ArrayList
+- Generate student report
+
+## Technologies Used
+- Java
+- VS Code
+
+## Output
+The program displays:
+- Student names
+- Marks
+- Average
+- Highest and Lowest score
